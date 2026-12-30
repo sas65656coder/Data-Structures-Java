@@ -1,19 +1,22 @@
 package Stack;
 
 public class LinkedStack<E> implements Stack<E>{
+
+
     @Override
     public void push(E data) {
+        slist.addFirst();
 
     }
 
     @Override
     public E pop() {
-        return null;
+        return slist.removeFirst() ;
     }
 
     @Override
     public E top() {
-        return null;
+        return slist.getFirst();
     }
 
     @Override
@@ -24,5 +27,8 @@ public class LinkedStack<E> implements Stack<E>{
     @Override
     public boolean isEmpty() {
         return false;
+    }
+    public void display(){
+        slist.display();
     }
 }
