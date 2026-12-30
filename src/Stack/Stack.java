@@ -1,4 +1,5 @@
 package Stack;
 
-public interface Stack {
+public interface Stack<E> {
+    
 }
